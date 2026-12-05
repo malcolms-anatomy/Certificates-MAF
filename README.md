@@ -50,12 +50,12 @@ MAF uses the following certificate numbering structure:
 
 | Code | Certificate Type |
 |---|---|
-| `CE` | Certificate of Appreciation |
+| `CA` | Certificate of Appreciation |
 | `CP` | Certificate of Participation |
 
 ### Examples
 
-- `MAF/CE/2026/001` – Certificate of Appreciation
+- `MAF/CA/2026/001` – Certificate of Appreciation
 - `MAF/CP/2026/001` – Certificate of Participation
 
 Each certificate category maintains its own sequential numbering.
@@ -151,7 +151,7 @@ The first registered certificate recipient in this repository is:
 
 | Certificate Type | Certificate Number |
 |---|---|
-| Certificate of Appreciation | `MAF/CE/2026/001` |
+| Certificate of Appreciation | `MAF/CA/2026/001` |
 | Certificate of Participation | `MAF/CP/2026/001` |
 
 ## Organisation
