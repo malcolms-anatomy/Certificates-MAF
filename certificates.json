@@ -1,0 +1,25 @@
+
+{
+  "certificates": [
+    {
+      "certificate_number": "MAF/CE/2026/001",
+      "recipient_name": "Esther Friday",
+      "designation": "Prosthetics and Orthotics Technical Lead",
+      "certificate_type": "Certificate of Appreciation",
+      "issue_date": "2026-12-30",
+      "year": 2026,
+      "status": "valid",
+      "issuing_organisation": "Malcolms Anatomy Foundation"
+    },
+    {
+      "certificate_number": "MAF/CP/2026/001",
+      "recipient_name": "Esther Friday",
+      "designation": "Prosthetics and Orthotics Technical Lead",
+      "certificate_type": "Certificate of Participation",
+      "issue_date": "2026-12-30",
+      "year": 2026,
+      "status": "valid",
+      "issuing_organisation": "Malcolms Anatomy Foundation"
+    }
+  ]
+}
